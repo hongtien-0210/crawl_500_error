@@ -24,7 +24,7 @@ jobs:
     - name: Run Playwright Route Health Tests
       run: npx playwright test
       env:
-        BASE_URL: ${{ secrets.BASE_URL || 'https://giftmarket.vn' }}
+       BASE_URL: ${{ secrets.BASE_URL || 'https://www.giftmarket.com.vn' }}
     - uses: actions/upload-artifact@v4
       if: always()
       with:

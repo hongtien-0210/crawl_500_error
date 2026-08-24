@@ -14,6 +14,7 @@ export const TARGET_ROUTES = [
   '/vi/shipping',
   '/vi/returns',
   '/vi/payment',
+  '/vi/categories',
 
   // Thêm các đường link cần kiểm tra vào đây
 ];

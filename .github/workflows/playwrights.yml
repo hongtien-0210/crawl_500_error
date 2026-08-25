@@ -33,10 +33,9 @@ jobs:
         retention-days: 14
 
     - name: Send Telegram Notification on Failure
-      # if: failure()
-      if:always()
+      if: always()
       run: |
         curl -s -X POST "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/sendMessage" \
           -d "chat_id=${{ secrets.TELEGRAM_CHAT_ID }}" \
-          -d "text=🚨 *CẢNH BÁO: Phát hiện lỗi HTTP 500!*%0A%0AWebsite www.giftmarket.com.vn có đường dẫn bị sập.%0A👉 Kiểm tra ngay trên GitHub Actions!" \
+          -d "text=🔔 *TEST THÔNG BÁO:* Hệ thống kiểm tra website giftmarket.com.vn đang hoạt động!" \
           -d "parse_mode=Markdown"
